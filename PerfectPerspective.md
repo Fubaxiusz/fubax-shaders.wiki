@@ -1,31 +1,48 @@
-![Metro Exodus, with vertical FOV at 83](https://github.com/Fubaxiusz/fubax-shaders/assets/34406163/91066ccf-f5d2-470a-a570-34e325d08e13)
-![Perfect Perspective shader in Metro Exodus, with vertical FOV at 83](https://github.com/Fubaxiusz/fubax-shaders/assets/34406163/07371ce3-354a-4aed-b1b6-3e151d20d240)
+![Metro Exodus, with vertical FOV at 83](https://github.com/Fubaxiusz/fubax-shaders/assets/34406163/e52ef1bc-4161-41e1-b305-4bec09117726)
+![Perfect Perspective shader in Metro Exodus, with vertical FOV at 83](https://github.com/Fubaxiusz/fubax-shaders/assets/34406163/275a7492-5c01-4ea0-b4bd-f7d64a321919)
 
-*Example of Perfect Perspective at 83° vertical FOV in Metro Exodus, shader on the **right**, original on the **left**. `PANTOMORPHIC_MODE 1`, *k-horizontal* `0.5`, *k-vertical* `0.88`*
+*Example of Perfect Perspective at 83° vertical FOV in Metro Exodus, original on the **left**, shader on the **right**. `PANTOMORPHIC_MODE 1`, *k-horizontal* `0.5`, *k-vertical* `0.88`*
 
 # Guide to Perfect Perspective
 
-## Finding in-game FoV (field of view)
+## How to find game FOV?
 
-It is important to set the *Perfect Perspective* FOV value to match the one selected in-game. Sometimes this is a straightforward number, sometimes it can be estimated, and in extreme cases, additional software can be used to determine the in-game FOV.
+It is important to set the *Perfect Perspective* FOV value to match the one selected in-game for beautiful results. Sometimes this is a straightforward number, sometimes it can be estimated, and in extreme cases, additional software can be used to determine the in-game FOV.
 
-### Here are some steps you can take to determine the FOV
+### What steps I take to determine the FOV?
 
 1. Check the game settings for an adjustable *FOV value*.
    - Usually located in the *"Game Options"* or *"Display Settings"*.
-2. Look for [PC-Gaming Wiki website](https://pcgamingwiki.com/) game-specific information on FOV.
-   - This can be useful to find the configuration file where you can edit the FOV.
-   - A good resource for finding out if the FOV is *horizontal*/*vertical*.
-3. Manually test FOV.
+   - If it's small (60-80) it's most likely *vertical FOV*
+   - If it's bigger (80-110) it's probably *horizontal FOV*
+2. [PC-Gaming Wiki website](https://pcgamingwiki.com/) has game-specific information on FOV.
+   - Tells the location of configuration file where you can edit the FOV.
+   - You can find out there if FOV is *horizontal*/*vertical*.
+3. Manually test FOV (always recommended).
    - Find out if the game FOV is *horizontal/vertical* or *4:3*, etc.
    - For a raw value, this method is prone to errors.
-4. Use the [fSpy software](https://fspy.io) to determine the FOV value.
+4. Use the [fSpy software](https://fspy.io) to determine the FOV value the hard way.
    - This is the best option if none of the above works.
-   - Simply take a screenshot and open it in fSpy software to analyze.
+   - Simply take a screenshot and open it in **fSpy** software to analyze.
 
-### Manually testing for the FOV value
+### How to manually test the FOV value?
 
-*To be added*
+1. Look for a round object facing you:
+
+![Round object at the center](https://github.com/Fubaxiusz/fubax-shaders/assets/34406163/c11310af-df80-4b65-af7e-3a37ed22b0fa)
+
+2. Rotate camera so that object is in the corner:
+
+![Round object at the corner](https://github.com/Fubaxiusz/fubax-shaders/assets/34406163/a643f258-24e3-44fb-9fb6-6e307b267492)
+
+3. Enable *Perfect Perspective* and set all ***k*** values to `0.5`:
+
+![Round object perfectly round](https://github.com/Fubaxiusz/fubax-shaders/assets/34406163/8c2433e0-e4b7-469e-92fc-e9daadbef9ca)
+
+4. The object should be exactly round.
+   - If its squeezed too much, try changing FOV type to *horizontal/diagonal*.
+   - If its elongated too much, try changing FOV type to *vertical/4:3*.
+   - Tilt your head to see better.
 
 ### Using fSpy to find the FOV
 

@@ -98,3 +98,8 @@ Perfect perspective shader enlarges the center of the screen, which may lead to 
    - *Perfect Perspective's* **Calibration mode** can help you find the proper value for the super resolution scale.
 
 Unfortunately, blurriness is unavoidable without compromises, like black borders. The perfect fix would be to path-trace the whole game with distortion baked into ray directions or by using dynamic sampling resolution, but that requires in-engine implementation.
+
+![]()
+<p align=center>
+© 2023 Jakub Maksymilian Fober
+</p>

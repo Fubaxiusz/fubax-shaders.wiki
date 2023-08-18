@@ -64,7 +64,7 @@ You may have noticed that Perfect Perspective also affects the UI, like the mini
 
 1. Download ReShade with full add-on support from [https://reshade.me/](https://reshade.me/#download).
 2. Install ReShade with full add-on support.
-3. Download the [**ReshadeEffectShaderToggler.addon**](https://github.com/4lex4nder/ReshadeEffectShaderToggler/releases/latest) from GitHub.
+3. Download the [**ReshadeEffectShaderToggler.addon** v1.2.3](https://github.com/4lex4nder/ReshadeEffectShaderToggler/releases/v.1.2.3/) from GitHub.
 4. Copy the **ReshadeEffectShaderToggler.addon** to the game folder where ReShade is installed.
 5. Launch the game and open ReShade UI, move the UI window somewhere to the right.
 6. Enable *Perfect Perspective*.
